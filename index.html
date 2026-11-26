@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>If I Were a Tree</title>
+    <meta name="description" content="Enter your birthday, pick a tree, and watch it grow for exactly as long as you've been alive, under the real sky from the night you were born." />
+    <meta name="theme-color" content="#0b1328" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='4' fill='%23c2412d'/><circle cx='16' cy='13' r='8' fill='%23f7ead6'/><rect x='15' y='18' width='2' height='9' fill='%23f7ead6'/></svg>" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;600;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet" />
+  </head>
+  <body data-screen="intro" class="loading">
+    <canvas id="scene" aria-label="Your tree under the night sky. Drag to turn the view, scroll to zoom."></canvas>
+
+    <div id="loader" class="loader" role="status" aria-live="polite">
+      <div class="loader-slip">
+        <p class="loader-title">If I were a tree</p>
+        <div class="loader-line"><span id="loader-bar"></span></div>
+        <p id="loader-text" class="loader-text">Mixing the inks</p>
+      </div>
+    </div>
+
+    <button id="sound" class="sound" aria-pressed="true" aria-label="Sound on">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path class="spk" d="M4 9.5h3.2L12 5.5v13l-4.8-4H4z" /><path class="on" d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11" /><path class="off" d="M15.5 9.5l5 5m0-5-5 5" /></svg>
+    </button>
+
+    <header class="cartouche">
+      <h1>If I were a tree</h1>
+      <p id="cartouche-sub" class="cartouche-sub" hidden></p>
+    </header>
+
+    <section id="intro" class="screen">
+      <div class="intro">
+        <p class="lede">How tall would you be, if you had been a tree since the day you were born?</p>
+        <form id="birth-form" class="birth-form" novalidate>
+          <fieldset class="dob">
+            <legend>Born on</legend>
+            <div class="row">
+              <label class="slip day"><span>Day</span><input id="dob-d" inputmode="numeric" autocomplete="bday-day" maxlength="2" placeholder="3" /></label>
+              <label class="slip month"><span>Month</span><select id="dob-m" autocomplete="bday-month"><option value="" selected disabled>Choose</option></select></label>
+              <label class="slip year"><span>Year</span><input id="dob-y" inputmode="numeric" autocomplete="bday-year" maxlength="4" placeholder="1999" /></label>
+              <button type="submit" class="seal-btn">Plant</button>
+            </div>
+          </fieldset>
+          <p id="dob-preview" class="preview" aria-live="polite"></p>
+          <p id="birth-error" class="error" role="alert"></p>
+        </form>
+        <p class="fine">The sky becomes the one you were born under. Nothing you enter leaves your browser.</p>
+      </div>
+    </section>
+
+    <section id="pick" class="screen">
+      <div class="sheet" role="group" aria-labelledby="pick-title">
+        <div class="sheet-head">
+          <h2 id="pick-title">Choose your tree</h2>
+          <p>It grows for exactly as long as you have been alive: <span id="alive"></span>.</p>
+        </div>
+        <div id="species" class="proofs"></div>
+      </div>
+    </section>
+
+    <section id="grow" class="screen" aria-live="polite">
+      <div class="counter">
+        <span id="age-now" class="age">0</span>
+        <span class="unit">years old</span>
+        <span class="meta"><span id="year-now"></span> · <span id="height-now">0 m</span></span>
+      </div>
+      <div id="toasts" class="toasts"></div>
+      <button id="skip" class="text-btn skip">Skip to today</button>
+    </section>
+
+    <div id="lifeline" class="lifeline" aria-hidden="true">
+      <div class="ll-track"><div class="ll-fill"></div></div>
+      <div id="ll-marks" class="ll-marks"></div>
+      <label class="ll-scrub"><span class="visually-hidden">Fast-forward your tree to another age</span><input id="ff" type="range" min="1" step="1" /></label>
+      <output id="ff-out" class="ll-out">today</output>
+    </div>
+
+    <section id="reveal" class="screen">
+      <div class="colophon">
+        <h2 id="headline"></h2>
+        <p id="stats" class="summary"></p>
+        <p id="fact" class="fact"></p>
+        <div class="actions">
+          <button id="share" class="seal-btn">Share print</button>
+          <button id="rings-open" class="slip-btn">See my rings</button>
+        </div>
+        <div class="actions quiet">
+          <button id="save" class="text-btn">Save print</button>
+          <button id="again" class="text-btn">Try another tree</button>
+          <button id="restart" class="text-btn">Change birthday</button>
+          <a class="text-btn" href="https://onetreeplanted.org" target="_blank" rel="noopener">Plant a real tree<svg class="out" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 9 9 3M4.5 3H9v4.5" /></svg></a>
+        </div>
+      </div>
+      <div id="seal" class="seal" role="img" tabindex="0"><span id="seal-y"></span><span id="seal-md"></span></div>
+      <p id="sky-line" class="seal-note"></p>
+      <div class="wipe" aria-hidden="true"></div>
+    </section>
+
+    <dialog id="rings-dialog" class="rings-dialog" aria-labelledby="rings-title">
+      <h2 id="rings-title" class="visually-hidden">Your tree rings</h2>
+      <canvas id="rings" aria-label="Tree rings, one per year of your life"></canvas>
+      <div class="actions">
+        <button id="rings-save" class="seal-btn">Save rings</button>
+        <button id="rings-close" class="slip-btn">Close</button>
+      </div>
+    </dialog>
+
+    <div class="grain" aria-hidden="true"></div>
+    <div class="frame" aria-hidden="true"></div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

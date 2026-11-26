@@ -1,0 +1,551 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-26T07:33:36+00:00",
+  "title": "Design System: If I Were a Tree",
+  "extensions": {
+    "colorMeta": {
+      "night": {
+        "role": "neutral",
+        "displayName": "Night Indigo",
+        "canonical": "oklch(19.2% 0.044 266.6)",
+        "tonalRamp": [
+          "oklch(15% 0.044 266.6)",
+          "oklch(26% 0.044 266.6)",
+          "oklch(38% 0.044 266.6)",
+          "oklch(50% 0.044 266.6)",
+          "oklch(62% 0.044 266.6)",
+          "oklch(74% 0.044 266.6)",
+          "oklch(85% 0.044 266.6)",
+          "oklch(95% 0.044 266.6)"
+        ]
+      },
+      "indigo": {
+        "role": "neutral",
+        "displayName": "Indigo",
+        "canonical": "oklch(33.4% 0.084 260.8)",
+        "tonalRamp": [
+          "oklch(15% 0.084 260.8)",
+          "oklch(26% 0.084 260.8)",
+          "oklch(38% 0.084 260.8)",
+          "oklch(50% 0.084 260.8)",
+          "oklch(62% 0.084 260.8)",
+          "oklch(74% 0.084 260.8)",
+          "oklch(85% 0.084 260.8)",
+          "oklch(95% 0.084 260.8)"
+        ]
+      },
+      "paper": {
+        "role": "secondary",
+        "displayName": "Washi Cream",
+        "canonical": "oklch(92.8% 0.042 92.2)",
+        "tonalRamp": [
+          "oklch(15% 0.042 92.2)",
+          "oklch(26% 0.042 92.2)",
+          "oklch(38% 0.042 92.2)",
+          "oklch(50% 0.042 92.2)",
+          "oklch(62% 0.042 92.2)",
+          "oklch(74% 0.042 92.2)",
+          "oklch(85% 0.042 92.2)",
+          "oklch(95% 0.042 92.2)"
+        ]
+      },
+      "paper-hi": {
+        "role": "secondary",
+        "displayName": "Bright Washi",
+        "canonical": "oklch(95.5% 0.033 91.7)",
+        "tonalRamp": [
+          "oklch(15% 0.033 91.7)",
+          "oklch(26% 0.033 91.7)",
+          "oklch(38% 0.033 91.7)",
+          "oklch(50% 0.033 91.7)",
+          "oklch(62% 0.033 91.7)",
+          "oklch(74% 0.033 91.7)",
+          "oklch(85% 0.033 91.7)",
+          "oklch(95% 0.033 91.7)"
+        ]
+      },
+      "paper-lo": {
+        "role": "secondary",
+        "displayName": "Aged Washi",
+        "canonical": "oklch(86.9% 0.055 89.9)",
+        "tonalRamp": [
+          "oklch(15% 0.055 89.9)",
+          "oklch(26% 0.055 89.9)",
+          "oklch(38% 0.055 89.9)",
+          "oklch(50% 0.055 89.9)",
+          "oklch(62% 0.055 89.9)",
+          "oklch(74% 0.055 89.9)",
+          "oklch(85% 0.055 89.9)",
+          "oklch(95% 0.055 89.9)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Sumi Ink",
+        "canonical": "oklch(19.1% 0 0)",
+        "tonalRamp": [
+          "oklch(15% 0.000 0.0)",
+          "oklch(26% 0.000 0.0)",
+          "oklch(38% 0.000 0.0)",
+          "oklch(50% 0.000 0.0)",
+          "oklch(62% 0.000 0.0)",
+          "oklch(74% 0.000 0.0)",
+          "oklch(85% 0.000 0.0)",
+          "oklch(95% 0.000 0.0)"
+        ]
+      },
+      "ink-soft": {
+        "role": "neutral",
+        "displayName": "Faded Ink",
+        "canonical": "rgba(20, 20, 20, 0.62)",
+        "tonalRamp": [
+          "oklch(15% 0.000 0.0)",
+          "oklch(26% 0.000 0.0)",
+          "oklch(38% 0.000 0.0)",
+          "oklch(50% 0.000 0.0)",
+          "oklch(62% 0.000 0.0)",
+          "oklch(74% 0.000 0.0)",
+          "oklch(85% 0.000 0.0)",
+          "oklch(95% 0.000 0.0)"
+        ]
+      },
+      "seal": {
+        "role": "primary",
+        "displayName": "Vermilion Seal",
+        "canonical": "oklch(55.6% 0.168 31.5)",
+        "tonalRamp": [
+          "oklch(15% 0.168 31.5)",
+          "oklch(26% 0.168 31.5)",
+          "oklch(38% 0.168 31.5)",
+          "oklch(50% 0.168 31.5)",
+          "oklch(62% 0.168 31.5)",
+          "oklch(74% 0.168 31.5)",
+          "oklch(85% 0.168 31.5)",
+          "oklch(95% 0.168 31.5)"
+        ]
+      },
+      "seal-hi": {
+        "role": "primary",
+        "displayName": "Bright Seal",
+        "canonical": "oklch(59.5% 0.174 31.7)",
+        "tonalRamp": [
+          "oklch(15% 0.174 31.7)",
+          "oklch(26% 0.174 31.7)",
+          "oklch(38% 0.174 31.7)",
+          "oklch(50% 0.174 31.7)",
+          "oklch(62% 0.174 31.7)",
+          "oklch(74% 0.174 31.7)",
+          "oklch(85% 0.174 31.7)",
+          "oklch(95% 0.174 31.7)"
+        ]
+      },
+      "seal-ink": {
+        "role": "primary",
+        "displayName": "Seal Cream",
+        "canonical": "oklch(94.7% 0.029 80.7)",
+        "tonalRamp": [
+          "oklch(15% 0.029 80.7)",
+          "oklch(26% 0.029 80.7)",
+          "oklch(38% 0.029 80.7)",
+          "oklch(50% 0.029 80.7)",
+          "oklch(62% 0.029 80.7)",
+          "oklch(74% 0.029 80.7)",
+          "oklch(85% 0.029 80.7)",
+          "oklch(95% 0.029 80.7)"
+        ]
+      },
+      "on-night": {
+        "role": "neutral",
+        "displayName": "Moon Text",
+        "canonical": "oklch(92.8% 0.042 92.2)",
+        "tonalRamp": [
+          "oklch(15% 0.042 92.2)",
+          "oklch(26% 0.042 92.2)",
+          "oklch(38% 0.042 92.2)",
+          "oklch(50% 0.042 92.2)",
+          "oklch(62% 0.042 92.2)",
+          "oklch(74% 0.042 92.2)",
+          "oklch(85% 0.042 92.2)",
+          "oklch(95% 0.042 92.2)"
+        ]
+      },
+      "on-night-soft": {
+        "role": "neutral",
+        "displayName": "Moon Text Soft",
+        "canonical": "rgba(241, 231, 200, 0.78)",
+        "tonalRamp": [
+          "oklch(15% 0.042 92.2)",
+          "oklch(26% 0.042 92.2)",
+          "oklch(38% 0.042 92.2)",
+          "oklch(50% 0.042 92.2)",
+          "oklch(62% 0.042 92.2)",
+          "oklch(74% 0.042 92.2)",
+          "oklch(85% 0.042 92.2)",
+          "oklch(95% 0.042 92.2)"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Night Rule",
+        "canonical": "rgba(241, 231, 200, 0.22)",
+        "tonalRamp": [
+          "oklch(15% 0.042 92.2)",
+          "oklch(26% 0.042 92.2)",
+          "oklch(38% 0.042 92.2)",
+          "oklch(50% 0.042 92.2)",
+          "oklch(62% 0.042 92.2)",
+          "oklch(74% 0.042 92.2)",
+          "oklch(85% 0.042 92.2)",
+          "oklch(95% 0.042 92.2)"
+        ]
+      },
+      "bokashi-low": {
+        "role": "tertiary",
+        "displayName": "Bokashi Low",
+        "tonalRamp": [
+          "oklch(15% 0.070 255.0)",
+          "oklch(26% 0.070 255.0)",
+          "oklch(38% 0.070 255.0)",
+          "oklch(50% 0.070 255.0)",
+          "oklch(62% 0.070 255.0)",
+          "oklch(74% 0.070 255.0)",
+          "oklch(85% 0.070 255.0)",
+          "oklch(95% 0.070 255.0)"
+        ]
+      },
+      "horizon-haze": {
+        "role": "tertiary",
+        "displayName": "Horizon Haze",
+        "tonalRamp": [
+          "oklch(15% 0.060 252.0)",
+          "oklch(26% 0.060 252.0)",
+          "oklch(38% 0.060 252.0)",
+          "oklch(50% 0.060 252.0)",
+          "oklch(62% 0.060 252.0)",
+          "oklch(74% 0.060 252.0)",
+          "oklch(85% 0.060 252.0)",
+          "oklch(95% 0.060 252.0)"
+        ]
+      },
+      "deep-water": {
+        "role": "tertiary",
+        "displayName": "Deep Water",
+        "tonalRamp": [
+          "oklch(15% 0.080 262.0)",
+          "oklch(26% 0.080 262.0)",
+          "oklch(38% 0.080 262.0)",
+          "oklch(50% 0.080 262.0)",
+          "oklch(62% 0.080 262.0)",
+          "oklch(74% 0.080 262.0)",
+          "oklch(85% 0.080 262.0)",
+          "oklch(95% 0.080 262.0)"
+        ]
+      },
+      "hill-far": {
+        "role": "tertiary",
+        "displayName": "Far Hill",
+        "tonalRamp": [
+          "oklch(15% 0.070 258.0)",
+          "oklch(26% 0.070 258.0)",
+          "oklch(38% 0.070 258.0)",
+          "oklch(50% 0.070 258.0)",
+          "oklch(62% 0.070 258.0)",
+          "oklch(74% 0.070 258.0)",
+          "oklch(85% 0.070 258.0)",
+          "oklch(95% 0.070 258.0)"
+        ]
+      },
+      "hill-mid": {
+        "role": "tertiary",
+        "displayName": "Mid Hill",
+        "tonalRamp": [
+          "oklch(15% 0.080 260.0)",
+          "oklch(26% 0.080 260.0)",
+          "oklch(38% 0.080 260.0)",
+          "oklch(50% 0.080 260.0)",
+          "oklch(62% 0.080 260.0)",
+          "oklch(74% 0.080 260.0)",
+          "oklch(85% 0.080 260.0)",
+          "oklch(95% 0.080 260.0)"
+        ]
+      },
+      "hill-near": {
+        "role": "tertiary",
+        "displayName": "Near Hill",
+        "tonalRamp": [
+          "oklch(15% 0.070 262.0)",
+          "oklch(26% 0.070 262.0)",
+          "oklch(38% 0.070 262.0)",
+          "oklch(50% 0.070 262.0)",
+          "oklch(62% 0.070 262.0)",
+          "oklch(74% 0.070 262.0)",
+          "oklch(85% 0.070 262.0)",
+          "oklch(95% 0.070 262.0)"
+        ]
+      },
+      "bank-green": {
+        "role": "tertiary",
+        "displayName": "Bank Green",
+        "tonalRamp": [
+          "oklch(15% 0.025 180.0)",
+          "oklch(26% 0.025 180.0)",
+          "oklch(38% 0.025 180.0)",
+          "oklch(50% 0.025 180.0)",
+          "oklch(62% 0.025 180.0)",
+          "oklch(74% 0.025 180.0)",
+          "oklch(85% 0.025 180.0)",
+          "oklch(95% 0.025 180.0)"
+        ]
+      },
+      "lantern": {
+        "role": "tertiary",
+        "displayName": "Lantern Amber",
+        "tonalRamp": [
+          "oklch(15% 0.110 78.0)",
+          "oklch(26% 0.110 78.0)",
+          "oklch(38% 0.110 78.0)",
+          "oklch(50% 0.110 78.0)",
+          "oklch(62% 0.110 78.0)",
+          "oklch(74% 0.110 78.0)",
+          "oklch(85% 0.110 78.0)",
+          "oklch(95% 0.110 78.0)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The growing age counter only."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Reveal sentence in the colophon; proof-sheet title at 32px."
+      },
+      "lede": {
+        "displayName": "Lede",
+        "purpose": "The single intro question on night."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Vertical cartouche title."
+      },
+      "stat": {
+        "displayName": "Stat",
+        "purpose": "Colophon stat lines; leading figure 800 26px tabular."
+      },
+      "button": {
+        "displayName": "Button",
+        "purpose": "Seal and slip buttons, toasts."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Base text."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Form labels, text buttons, fine print and metadata."
+      }
+    },
+    "shadows": [
+      {
+        "name": "slip-lift",
+        "value": "0 6px 16px rgba(0, 0, 0, 0.28)",
+        "purpose": "Slip buttons and the date field at rest."
+      },
+      {
+        "name": "seal-glow",
+        "value": "inset 0 0 0 2px rgba(248, 236, 216, 0.28), 0 6px 16px rgba(60, 10, 0, 0.35)",
+        "purpose": "Seal button; hover deepens to 0 8px 22px rgba(60, 10, 0, 0.45)."
+      },
+      {
+        "name": "key-block",
+        "value": "inset 0 0 0 3px #f1e7c8, inset 0 0 0 4px #141414, 0 8px 24px rgba(0, 0, 0, 0.35)",
+        "purpose": "Cartouche double border over a 2px ink border."
+      },
+      {
+        "name": "sheet",
+        "value": "inset 0 0 0 5px #f1e7c8, inset 0 0 0 6px rgba(20, 20, 20, 0.5), 0 24px 60px rgba(0, 0, 0, 0.5)",
+        "purpose": "Proof sheet; rings dialog uses 0 30px 80px rgba(0, 0, 0, 0.6)."
+      },
+      {
+        "name": "toast",
+        "value": "0 8px 20px rgba(0, 0, 0, 0.35)",
+        "purpose": "Milestone toasts."
+      },
+      {
+        "name": "proof-hover",
+        "value": "0 8px 18px rgba(30, 20, 0, 0.18)",
+        "purpose": "Proof card hover with a 2px rise."
+      },
+      {
+        "name": "frame",
+        "value": "inset 0 0 0 1px rgba(20, 20, 20, 0.55), inset 0 0 80px rgba(5, 8, 20, 0.55)",
+        "purpose": "Inner ink hairline and vignette on the paper frame."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Default easing for screens, presses, toasts, the seal."
+      },
+      {
+        "name": "screen-fade",
+        "value": "opacity 0.8s",
+        "purpose": "Crossfade between screens over the shared scene."
+      },
+      {
+        "name": "baren-wipe",
+        "value": "1.2s cubic-bezier(0.7, 0, 0.2, 1)",
+        "purpose": "Paper wipe drawn off the print right to left at the reveal."
+      },
+      {
+        "name": "stamp",
+        "value": "0.7s ease, 1.15s delay",
+        "purpose": "Seal drops from scale 1.7, -14deg, blur 3px to rest at -4deg."
+      },
+      {
+        "name": "slip",
+        "value": "2.6s ease",
+        "purpose": "Toast enters with a -1deg tilt, holds, lifts away."
+      },
+      {
+        "name": "rise",
+        "value": "0.5s ease",
+        "purpose": "Rings dialog entry, 16px up."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "proof-3col",
+        "value": "899px"
+      },
+      {
+        "name": "mobile",
+        "value": "759px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Seal Button",
+      "kind": "button",
+      "refersTo": "button-seal",
+      "description": "The one primary action per cluster: Plant, Share print, Save rings.",
+      "html": "<button class=\"ds-seal-btn\">Plant</button>",
+      "css": ".ds-seal-btn { border: 0; border-radius: 3px; background: var(--seal, #c2412d); color: var(--seal-ink, #f8ecd8); font: 600 17px/1 \"Shippori Mincho\", \"Hiragino Mincho ProN\", serif; letter-spacing: 0.04em; padding: 14px 22px; min-height: 48px; cursor: pointer; box-shadow: inset 0 0 0 2px rgba(248, 236, 216, 0.28), 0 6px 16px rgba(60, 10, 0, 0.35); transition: background 0.2s, transform 0.15s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.2s; } .ds-seal-btn:hover { background: var(--seal-hi, #d24b35); box-shadow: inset 0 0 0 2px rgba(248, 236, 216, 0.4), 0 8px 22px rgba(60, 10, 0, 0.45); } .ds-seal-btn:active { transform: scale(0.97) rotate(-0.6deg); } .ds-seal-btn:focus-visible { outline: 2px solid var(--seal, #c2412d); outline-offset: 3px; }"
+    },
+    {
+      "name": "Slip Button",
+      "kind": "button",
+      "refersTo": "button-slip",
+      "description": "Secondary actions as paper slips with an ink border.",
+      "html": "<button class=\"ds-slip-btn\">See my rings</button>",
+      "css": ".ds-slip-btn { border: 1.5px solid var(--ink, #141414); border-radius: 2px; background: var(--paper, #f1e7c8); color: var(--ink, #141414); font: 600 16px/1 \"Shippori Mincho\", \"Hiragino Mincho ProN\", serif; padding: 13px 18px; min-height: 48px; cursor: pointer; box-shadow: 0 6px 16px rgba(0, 0, 0, 0.28); transition: background 0.2s, transform 0.15s cubic-bezier(0.16, 1, 0.3, 1); } .ds-slip-btn:hover { background: var(--paper-hi, #f8f0d8); } .ds-slip-btn:active { transform: scale(0.97); } .ds-slip-btn:focus-visible { outline: 2px solid var(--seal, #c2412d); outline-offset: 3px; }"
+    },
+    {
+      "name": "Text Button",
+      "kind": "button",
+      "refersTo": "button-text",
+      "description": "Quiet underlined actions on night; outbound links carry a stroked SVG arrow.",
+      "html": "<div style=\"background:#0b1328;padding:16px\"><a class=\"ds-text-btn\" href=\"#\">Plant a real tree<svg class=\"ds-out\" viewBox=\"0 0 12 12\" aria-hidden=\"true\"><path d=\"M3 9 9 3M4.5 3H9v4.5\"/></svg></a></div>",
+      "css": ".ds-text-btn { border: 0; background: none; color: var(--on-night-soft, rgba(241, 231, 200, 0.78)); font: 500 14px \"Zen Kaku Gothic New\", system-ui, sans-serif; padding: 10px 6px; min-height: 44px; cursor: pointer; text-decoration: underline; text-decoration-color: rgba(241, 231, 200, 0.35); text-underline-offset: 5px; display: inline-flex; align-items: center; gap: 4px; transition: color 0.2s, text-decoration-color 0.2s; } .ds-text-btn:hover { color: var(--on-night, #f1e7c8); text-decoration-color: var(--seal, #c2412d); } .ds-text-btn:focus-visible { outline: 2px solid var(--seal, #c2412d); outline-offset: 3px; } .ds-out { width: 12px; height: 12px; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; }"
+    },
+    {
+      "name": "Date Field",
+      "kind": "input",
+      "refersTo": "input-date",
+      "description": "Birthday entry as a paper slip beside the seal button.",
+      "html": "<input class=\"ds-date\" type=\"date\" value=\"1999-12-03\" />",
+      "css": ".ds-date { color-scheme: light; font: 500 18px \"Zen Kaku Gothic New\", system-ui, sans-serif; color: var(--ink, #141414); background: var(--paper, #f1e7c8); border: 1.5px solid var(--ink, #141414); border-radius: 2px; padding: 11px 14px; min-height: 48px; box-shadow: 0 6px 16px rgba(0, 0, 0, 0.28); } .ds-date:focus-visible { outline: 2px solid var(--seal, #c2412d); outline-offset: 2px; }"
+    },
+    {
+      "name": "Title Cartouche",
+      "kind": "nav",
+      "refersTo": "cartouche",
+      "description": "Vertical paper title slip with a key-block double border; the only persistent chrome.",
+      "html": "<div style=\"background:#0b1328;padding:16px;display:flex;gap:8px;flex-direction:row-reverse;justify-content:flex-end\"><h1 class=\"ds-cartouche\">If I were a tree</h1><p class=\"ds-cartouche ds-cartouche-sub\">Mango tree, 26 years</p></div>",
+      "css": ".ds-cartouche { writing-mode: vertical-rl; margin: 0; background: var(--paper, #f1e7c8); color: var(--ink, #141414); border: 2px solid var(--ink, #141414); box-shadow: inset 0 0 0 3px var(--paper, #f1e7c8), inset 0 0 0 4px var(--ink, #141414), 0 8px 24px rgba(0, 0, 0, 0.35); font: 800 25px/1 \"Shippori Mincho\", \"Hiragino Mincho ProN\", serif; letter-spacing: 0.06em; padding: 16px 12px; } .ds-cartouche-sub { font: 600 15px/1.1 \"Shippori Mincho\", \"Hiragino Mincho ProN\", serif; letter-spacing: 0.05em; padding: 12px 8px; background: var(--paper-lo, #e2d3ab); }"
+    },
+    {
+      "name": "Proof Card",
+      "kind": "card",
+      "refersTo": "proof-card",
+      "description": "One species on the proof sheet: night thumbnail with ink silhouette, mincho name, metadata.",
+      "html": "<button class=\"ds-proof\"><span class=\"ds-proof-thumb\"></span><strong>Mango tree</strong><span class=\"ds-proof-meta\">30 m · lives 300 yrs</span></button>",
+      "css": ".ds-proof { display: grid; gap: 2px; text-align: left; padding: 6px 6px 8px; width: 180px; background: var(--paper-hi, #f8f0d8); border: 1px solid rgba(20, 20, 20, 0.28); border-radius: 2px; color: var(--ink, #141414); cursor: pointer; transition: border-color 0.2s, transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.2s; } .ds-proof:hover { border-color: var(--ink, #141414); transform: translateY(-2px); box-shadow: 0 8px 18px rgba(30, 20, 0, 0.18); } .ds-proof:focus-visible { outline: 2px solid var(--seal, #c2412d); outline-offset: 3px; } .ds-proof-thumb { display: block; aspect-ratio: 2 / 1; border: 1px solid var(--ink, #141414); margin-bottom: 6px; background: radial-gradient(circle at 20% 28%, #f1e7c8 7%, transparent 8%), linear-gradient(#0e1730, #2b4c7e 70%, #13254a 70%); } .ds-proof strong { font: 700 16px/1.15 \"Shippori Mincho\", \"Hiragino Mincho ProN\", serif; padding: 0 2px; } .ds-proof-meta { font: 400 11.5px \"Zen Kaku Gothic New\", system-ui, sans-serif; color: var(--ink-soft, rgba(20, 20, 20, 0.62)); font-variant-numeric: tabular-nums; padding: 0 2px; }"
+    },
+    {
+      "name": "Milestone Toast",
+      "kind": "custom",
+      "refersTo": "toast",
+      "description": "Paper slip that slips up during the grow with the key number in vermilion.",
+      "html": "<p class=\"ds-toast\">Taller than you at <b>4</b></p>",
+      "css": ".ds-toast { display: inline-block; margin: 0; padding: 10px 18px; background: var(--paper, #f1e7c8); color: var(--ink, #141414); border: 1.5px solid var(--ink, #141414); border-radius: 2px; font: 600 17px \"Shippori Mincho\", \"Hiragino Mincho ProN\", serif; box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35); } .ds-toast b { color: var(--seal, #c2412d); font-weight: 800; }"
+    },
+    {
+      "name": "Seal Stamp",
+      "kind": "custom",
+      "refersTo": "seal-stamp",
+      "description": "The birth-date seal stamped at the reveal, rotated -4deg with an inked inner ring.",
+      "html": "<div class=\"ds-seal\"><span>1999</span><span class=\"ds-seal-md\">12·3</span></div>",
+      "css": ".ds-seal { width: 96px; height: 96px; display: grid; place-content: center; text-align: center; background: var(--seal, #c2412d); color: var(--seal-ink, #f8ecd8); border-radius: 6px; font: 800 22px/1.05 \"Shippori Mincho\", \"Hiragino Mincho ProN\", serif; letter-spacing: 0.02em; font-variant-numeric: tabular-nums; box-shadow: inset 0 0 0 4px var(--seal, #c2412d), inset 0 0 0 6px rgba(248, 236, 216, 0.75); transform: rotate(-4deg); } .ds-seal-md { font-size: 18px; margin-top: 4px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Moonlit Woodblock",
+    "overview": "The whole viewport is a shin-hanga night print: a graded indigo bokashi sky, a cream moon, layered hill silhouettes thinning into horizon haze, striped water carrying a moon road, and flat toon-shaded trees outlined in sumi ink. Everything a visitor touches belongs to the print's paratext rather than to an app: the title is a vertical paper cartouche, the results are a colophon set straight onto the night, choices are paper slips with ink borders, and the single most important action is a vermilion seal. A 12px paper margin and a washi-fibre grain sit above everything, so the screen always reads as a sheet of printed paper.\n\nDensity is low and cinematic. The scene owns the frame; UI clusters in the lower left (lede, colophon) and the top right (cartouche), leaving the tree and the moon unobstructed. Paper surfaces appear only where the visitor must read closely or choose (the proof sheet, the rings card, toasts), and they always carry an ink key-block border. Motion borrows from printmaking: a baren wipe uncovers the final print and the seal stamps down with the birth date.\n\nThe build refuses the default WebGL toy: no glass panels, no sans KPI tiles, no auto-orbiting camera, and no faceted low-poly leaf blobs (the last is a product commitment).",
+    "keyCharacteristics": [
+      "Full-bleed 3D scene inside a fixed paper margin with washi grain over the whole viewport.",
+      "Two materials only: night (the print) and paper (the slips), joined by sumi ink lines.",
+      "One vermilion accent, reserved for the seal: primary action, the date stamp, slider thumb, focus ring.",
+      "Mincho serif for everything the print \"says\"; Gothic sans only for small working labels.",
+      "Toon shading on a 3-step ramp with back-face ink hulls; no smooth PBR surfaces."
+    ],
+    "rules": [
+      {
+        "name": "The One Seal Rule",
+        "body": "Vermilion appears once as an action per cluster. Every other button is a paper slip or underlined text. If two vermilion buttons sit together, one of them is wrong.",
+        "section": "colors"
+      },
+      {
+        "name": "The Two Materials Rule",
+        "body": "A surface is either night (the print) or paper (a slip laid on it). There is no third material: no translucent glass, no grey card, no tinted panel.",
+        "section": "colors"
+      },
+      {
+        "name": "The Print Speaks Mincho Rule",
+        "body": "Anything the visitor should feel is set in Shippori Mincho. The gothic never sets a headline, a number that matters, or a button.",
+        "section": "typography"
+      },
+      {
+        "name": "The Tabular Count Rule",
+        "body": "Every changing or comparable number (age, height, year, alive duration, seal date) uses tabular numerals.",
+        "section": "typography"
+      },
+      {
+        "name": "The Key-Block Rule",
+        "body": "A large paper surface gets a 2px ink border plus an inner inset ink ring, like a carved key-block line. Small slips get a single 1.5px ink border.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** keep the 12px paper frame and the washi grain above every screen; the viewport is always a sheet of paper.",
+      "**Do** make exactly one action per cluster a vermilion seal; everything else is a paper slip or an underlined text button.",
+      "**Do** give every paper surface a sumi ink border: 1.5px on small slips, 2px plus an inset ink ring on large ones.",
+      "**Do** set headlines, buttons, toasts and important numbers in Shippori Mincho, and reserve Zen Kaku Gothic New for small labels and metadata.",
+      "**Do** protect text on the night with a large soft radial or linear darkening of the scene, not a panel.",
+      "**Do** outline every 3D object with a back-face ink hull and shade it on the 3-step toon ramp.",
+      "**Do** keep corners at 2-3px on controls and 6px only on the seal.",
+      "**Do** let atmospheric fade (hill rings, mist, fog to horizon haze) carry depth in the scene."
+    ],
+    "donts": [
+      "**Don't** use glass, translucent blurred panels, or grey cards; the build has two materials, night and paper.",
+      "**Don't** use sans KPI tiles for results; numbers sit in mincho stat lines in the colophon.",
+      "**Don't** auto-orbit the camera; the view turns only when the visitor drags.",
+      "**Don't** render foliage as faceted low-poly blobs.",
+      "**Don't** add a second accent hue; the only warm lights besides vermilion are the lantern amber in the scene and the species' own leaf, bloom and autumn colours.",
+      "**Don't** use hard offset shadows; every shadow here is blurred."
+    ]
+  }
+}
